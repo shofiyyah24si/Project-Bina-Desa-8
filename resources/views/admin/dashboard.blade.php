@@ -1844,18 +1844,18 @@
                     <div>
                       <h4 class="card-title">Logistik Bencana</h4>
                       <p class="card-subtitle">
-                        Ample admin Vs Pixel admin
+                        Admin Vs  Guest
                       </p>
                     </div>
                     <div class="ms-auto">
                       <ul class="list-unstyled mb-0">
                         <li class="list-inline-item text-primary">
                           <span class="round-8 text-bg-primary rounded-circle me-1 d-inline-block"></span>
-                          Ample
+                          Admin
                         </li>
                         <li class="list-inline-item text-info">
                           <span class="round-8 text-bg-info rounded-circle me-1 d-inline-block"></span>
-                          Pixel Admin
+                           Guest
                         </li>
                       </ul>
                     </div>
